@@ -13,6 +13,6 @@ app.get("/message", (_req: Request, res: Response) => {
     })
 });
 
-const PORT = 3232;
+const PORT = process.env.PORT || 3232;
 
 app.listen(PORT, () => console.log("Server running on port: " + PORT));
